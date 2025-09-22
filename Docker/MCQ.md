@@ -23,7 +23,8 @@ There to solve this problem we use docker
 <img width="540" height="281" alt="Workflow docker drawio" src="https://github.com/user-attachments/assets/506c801d-a2bd-44db-9078-1ce6cf086b26" />
 
 
-
+- In Docker workflow, we write code, create an image using a Dockerfile, run it as a container, and optionally push it to a registry for deployment and scaling.
+  
 #### $${\color{blue}\textbf {Docker file}}$$
 - Text file that contains set of instructions for building docker image.
 
