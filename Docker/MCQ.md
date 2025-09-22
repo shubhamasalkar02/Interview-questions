@@ -40,7 +40,7 @@ A container is a lightweight, runnable instance of a Docker image that packages 
 
 ---
 
-## 4. What is Docker Architecture?
+## 5. What is Docker Architecture?
 
 <img width="1233" height="651" alt="image" src="https://github.com/user-attachments/assets/3c133cb7-a0e8-4cb2-81d6-e514b55780f3" />
 
@@ -59,17 +59,17 @@ This architecture allows for efficient container management and scalability acro
 
 ---
 
-## 5. What is Docker Daemon?
+## 6. What is Docker Daemon?
 Docker Daemon is the background service that handles container creation, management, and communication with other daemons.
   
 ---
 
-## 6. What is a Docker Registry?
+## 7. What is a Docker Registry?
 A Docker registry stores Docker images. Docker Hub is a public registry that anyone can use, and Docker looks for images on Docker Hub by default. You can even run your own private registry
   
 ---
 
-## 7. What are Docker Objects?
+## 8. What are Docker Objects?
 When you use Docker, you are creating and using images, containers, networks, volumes, plugins, and other objects.
 - Images → Read-only templates used to create containers.
 - Containers → Running instances of images.
@@ -78,10 +78,78 @@ When you use Docker, you are creating and using images, containers, networks, vo
   
 ---
 
-## 8. What is a Docker Image?
+## 9. What is a Docker Image?
 - An image is a read-only template with instructions for creating a Docker container.
 - An image is based on another image, with some additional customization.
 
 ---
 
-## 9. How do you make a Container Public in Docker?
+## 10. How do you make a Container Public in Docker?
+Container ip should map with instance ip to make container public.
+
+---
+
+## 11. What is Container Networking in Docker?
+Container networking allows containers to communicate with each other, with the host, and with external networks. It provides isolation and control over how data flows between containers.
+
+---
+
+## 12. What are Network Drivers in Docker?
+Docker provides several network drivers to manage container communication:
+- bridge: Default driver for standalone containers on a single host. Containers on the same bridge network can communicate with each other.
+- host: Removes network isolation between the container and the Docker host, allowing the container to share the host’s network namespace.
+- overlay: Creates a distributed network among multiple Docker daemons, enabling containers on different hosts to communicate. Commonly used in Docker Swarm for multi-host networking.
+- macvlan: Assigns a MAC address to a container, making it appear as a physical device on the network. Useful for legacy applications requiring direct network access.
+- none: Disables all networking for the container, providing complete isolation. Only the loopback interface is available.
+
+
+---
+
+## 13. What are Storage Mount Options in Docker?
+Docker provides volumes for persistent data, bind mounts for sharing host files, and tmpfs mounts for temporary in-memory storage
+
+#### 1. Volumes
+
+* Managed by Docker, stored in Docker's storage directory.
+* Persist data beyond container lifecycle.
+
+
+#### 2. Bind Mounts
+
+* Mounts host file or directory into container.
+* Reflects changes immediately.
+
+
+#### 3. tmpfs Mounts
+
+* Stores files in host memory (temporary).
+* Data lost on container stop.
+
+
+---
+
+## 14. What is Docker Volume?
+
+A volume is a persistent storage managed by Docker. Data in volumes remains even if the container stops or is deleted.
+Example:
+
+```bash
+docker volume create mydata
+docker run -v mydata:/app/data myapp
+```
+
+---
+
+## 15. What is Dockerfile?
+
+A Dockerfile is a text file containing instructions to build a Docker image. It defines the base image, app code, dependencies, and commands to run the container.
+Example:
+
+```dockerfile
+FROM python:3.9
+WORKDIR /app
+COPY . .
+RUN pip install -r requirements.txt
+CMD ["python", "app.py"]
+```
+
