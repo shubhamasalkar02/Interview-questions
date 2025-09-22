@@ -42,6 +42,9 @@ A container is a lightweight, runnable instance of a Docker image that packages 
 
 ## 4. What is Docker Architecture?
 
+<img width="1233" height="651" alt="image" src="https://github.com/user-attachments/assets/3c133cb7-a0e8-4cb2-81d6-e514b55780f3" />
+
+
 Docker follows a client-server model:
 
 - Docker Client (docker): The primary interface for users to interact with Docker. It sends commands (e.g., docker run) to the Docker daemon.
@@ -57,39 +60,28 @@ This architecture allows for efficient container management and scalability acro
 ---
 
 ## 5. What is Docker Daemon?
-**Answer:**  
-The Docker Daemon (`dockerd`) runs on the host machine and manages Docker objects like containers, images, networks, and volumes. It listens to Docker API requests.
-
+Docker Daemon is the background service that handles container creation, management, and communication with other daemons.
+  
 ---
 
 ## 6. What is a Docker Registry?
-**Answer:**  
-A Registry is a storage and distribution system for Docker images.  
-- **Public:** Docker Hub.  
-- **Private:** Company-specific registries.  
-It lets you push and pull images.
-
+A Docker registry stores Docker images. Docker Hub is a public registry that anyone can use, and Docker looks for images on Docker Hub by default. You can even run your own private registry
+  
 ---
 
 ## 7. What are Docker Objects?
-**Answer:**  
-Docker Objects are building blocks of Docker:  
-- **Images** → Blueprints for containers.  
-- **Containers** → Running instances of images.  
-- **Networks** → For container communication.  
-- **Volumes** → For persistent storage.
-
+When you use Docker, you are creating and using images, containers, networks, volumes, plugins, and other objects.
+- Images → Read-only templates used to create containers.
+- Containers → Running instances of images.
+- Volumes → Persistent storage for containers.
+- Networks → Enable communication between containers.
+  
 ---
 
 ## 8. What is a Docker Image?
-**Answer:**  
-A Docker Image is a **read-only template** used to create containers.  
-It contains the application code, libraries, and dependencies defined in the Dockerfile.
+- An image is a read-only template with instructions for creating a Docker container.
+- An image is based on another image, with some additional customization.
 
 ---
 
 ## 9. How do you make a Container Public in Docker?
-**Answer:**  
-1. Tag your image:  
-   ```bash
-   docker tag myapp username/myapp:latest
