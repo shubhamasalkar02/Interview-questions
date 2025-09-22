@@ -35,19 +35,24 @@ There to solve this problem we use docker
 ---
 
 ## 4. What is a Container?
-**Answer:**  
-A container is a lightweight, portable unit that packages an application and all its dependencies, so it runs the same anywhere.  
-It shares the host OS kernel but is isolated from other containers.
+A container is a lightweight, runnable instance of a Docker image that packages an application and its dependencies. It is isolated from other containers and the host, but can be connected to networks and storage. When deleted, its non-persistent state is lost. 
+
 
 ---
 
 ## 4. What is Docker Architecture?
-**Answer:**  
-Docker follows a **client-server architecture**:  
-- **Docker Client:** Sends commands (like `docker run`).  
-- **Docker Daemon:** Runs on the host, does the heavy lifting (builds, runs containers).  
-- **Docker Registry:** Stores images (like Docker Hub).  
-- **Docker Objects:** Components like images, containers, volumes, networks.
+
+Docker follows a client-server model:
+
+- Docker Client (docker): The primary interface for users to interact with Docker. It sends commands (e.g., docker run) to the Docker daemon.
+
+- Docker Daemon (dockerd): Runs in the background, listens for API requests, and manages Docker objects like containers, images, networks, and volumes.
+
+- Docker Registry: A storage system for Docker images. Docker Hub is the default public registry; you can also use private registries.
+
+- Docker Objects: Components such as images, containers, networks, and volumes that Docker manages.
+
+This architecture allows for efficient container management and scalability across different environments.
 
 ---
 
