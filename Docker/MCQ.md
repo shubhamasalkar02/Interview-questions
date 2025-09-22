@@ -129,27 +129,15 @@ Docker provides volumes for persistent data, bind mounts for sharing host files,
 ---
 
 ## 14. What is Docker Volume?
+Volumes are persistent data stores for containers, created and managed by Docker.
 
-A volume is a persistent storage managed by Docker. Data in volumes remains even if the container stops or is deleted.
-Example:
+When you create a volume, it's stored within a directory on the Docker host.
 
-```bash
-docker volume create mydata
-docker run -v mydata:/app/data myapp
-```
+Volumes are mounted into multiple containers simultaneously.
 
 ---
 
 ## 15. What is Dockerfile?
+A Dockerfile is a text-based document that's used to create a container image. It provides instructions to the image builder on the commands to run, files to copy, startup command, and more
 
-A Dockerfile is a text file containing instructions to build a Docker image. It defines the base image, app code, dependencies, and commands to run the container.
-Example:
-
-```dockerfile
-FROM python:3.9
-WORKDIR /app
-COPY . .
-RUN pip install -r requirements.txt
-CMD ["python", "app.py"]
-```
-
+---
