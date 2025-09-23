@@ -290,6 +290,7 @@ Helps reduce final image size by excluding unnecessary dependencies.
 
 ---
 36. What is the difference between Volume and Bind Mounts?
+
 | Feature     | Volumes                       | Bind Mounts                  |
 | ----------- | ----------------------------- | ---------------------------- |
 | Storage     | Managed by Docker             | Uses exact host path         |
