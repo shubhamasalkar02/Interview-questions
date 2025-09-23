@@ -195,3 +195,124 @@ docker history <image_name>
 ```
 
 ---
+
+## 24. Name a registry other than Docker Hub
+- **Amazon Elastic Container Registry (ECR)**  
+- **Google Container Registry (GCR)**  
+- **Azure Container Registry (ACR)**  
+- **Harbor**  
+
+---
+
+## 25. Difference between Dockerfile and Docker Compose file
+| Dockerfile                         | Docker Compose file                  |
+|-----------------------------------|---------------------------------------|
+| Defines how to build an image     | Defines how to run containers         |
+| Contains build instructions       | Contains services, networks, volumes  |
+| Single container focus             | Multi-container orchestration         |
+
+---
+
+## 26. What is an image layer?
+An **image layer** is a read-only layer created by each instruction in a Dockerfile.  
+Layers are stacked to form a complete image.
+
+---
+
+## 27. How is layering possible in an image?
+Layering is possible using **Union File Systems (UnionFS)**, which allows multiple read-only layers to stack and appear as a single filesystem.
+
+---
+
+## 28. What is stacking the layers?
+**Stacking layers** means combining multiple image layers (read-only + writable) to form a complete container filesystem.
+
+---
+
+## 29. What are Dockerfile instructions?
+Some common Dockerfile instructions:  
+- `FROM` → base image  
+- `RUN` → execute commands  
+- `COPY` / `ADD` → add files  
+- `CMD` / `ENTRYPOINT` → default command  
+- `ENV` → set environment variables  
+- `EXPOSE` → define ports  
+- `WORKDIR` → set working directory  
+
+---
+
+## 30. What is build cache and how does it work?
+The **build cache** stores results of previous Docker builds.  
+If an instruction and its context haven’t changed, Docker reuses the cached layer instead of rebuilding it, speeding up builds.
+
+---
+
+## 31. What are Dockerfile stages?
+Docker supports **multi-stage builds**:  
+- Allows multiple `FROM` statements.  
+- Each stage builds an image.  
+- Final image copies only necessary artifacts, making it smaller.  
+
+---
+
+## 32. What is host port and container port?
+- **Container port** → The port exposed inside the container.  
+- **Host port** → The port on the host machine mapped to the container port for external access.  
+
+---
+
+## 33. What is the difference between Registry and Repository?
+- **Registry** → A storage and distribution system for Docker images (e.g., Docker Hub, AWS ECR).  
+- **Repository** → A collection of related Docker images (different versions/tags) stored in a registry.  
+
+Example:  
+- Docker Hub = Registry  
+- `nginx` (with tags like `1.19`, `1.20`) = Repository  
+
+---
+
+## 34. What is Docker Compose?
+Docker Compose is a tool to **define and manage multi-container applications** using a YAML file (`docker-compose.yml`).  
+It allows you to configure services, networks, and volumes, and run them with:  
+```
+docker-compose up
+```
+
+---
+35. What is a Multi-Stage Build?
+A multi-stage build in Docker allows multiple FROM statements in a Dockerfile.
+
+Each FROM starts a new stage.
+
+You can copy only the required artifacts from one stage to another.
+
+Helps reduce final image size by excluding unnecessary dependencies.
+
+---
+36. What is the difference between Volume and Bind Mounts?
+| Feature     | Volumes                       | Bind Mounts                  |
+| ----------- | ----------------------------- | ---------------------------- |
+| Storage     | Managed by Docker             | Uses exact host path         |
+| Portability | Portable across systems       | Tied to host filesystem      |
+| Backups     | Easy to back up               | Harder to back up            |
+| Use Case    | Best for production workloads | Best for local dev/debugging |
+
+---
+## 37. What are the two primary storage options in Docker?
+Docker provides two main storage options:
+
+1. **Volumes** → Managed by Docker, stored in Docker's storage area.  
+   - Best for production use.  
+   - Portable and easy to back up.  
+
+2. **Bind Mounts** → Directly map a host directory/file into the container.  
+   - Useful for local development.  
+   - Depends on host filesystem path.  
+
+---
+## 38. What is Docker Client?
+The **Docker Client** is a command-line tool (`docker`) that allows users to interact with the Docker daemon.  
+- It sends requests (using Docker REST API) to the daemon (`dockerd`).  
+- Commands like `docker run`, `docker build`, `docker ps` are executed via the client.  
+
+---
