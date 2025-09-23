@@ -141,3 +141,57 @@ Volumes are mounted into multiple containers simultaneously.
 A Dockerfile is a text-based document that's used to create a container image. It provides instructions to the image builder on the commands to run, files to copy, startup command, and more
 
 ---
+
+## 16. How do Docker client and daemon communicate? Which API is used?
+The Docker client communicates with the Docker daemon using a **REST API** over **UNIX sockets** or **network interfaces** (TCP).
+
+---
+
+## 17. What is dockerd?
+`dockerd` is the **Docker daemon**. It listens for Docker API requests and manages Docker objects like images, containers, networks, and volumes.
+
+---
+
+## 18. Which language is Docker written in?
+Docker is mainly written in the **Go programming language (Golang)**.
+
+---
+
+## 19. Which technology does Docker use to provide isolated workspace containers?
+Docker uses **Linux kernel features** like:
+- **Namespaces** → for process and resource isolation  
+- **Control Groups (cgroups)** → for resource allocation (CPU, memory, etc.)  
+- **Union File Systems (UnionFS)** → for image layering  
+
+---
+
+## 20. What is environment in Docker?
+In Docker, **environment** refers to **environment variables** set inside a container using the `-e` flag or in Dockerfile with `ENV`.  
+They are used to configure applications without modifying code.
+
+---
+
+## 21. What is the difference between Container and VM?
+| Feature       | Container                          | Virtual Machine                |
+|---------------|------------------------------------|--------------------------------|
+| Isolation     | OS-level isolation                 | Hardware-level isolation       |
+| Performance   | Lightweight, faster startup        | Heavy, slower startup          |
+| Resource use  | Shares host kernel                 | Requires separate OS per VM    |
+| Size          | MBs                                | GBs                            |
+
+---
+
+## 22. What are the principles of Docker images?
+1. Images are **layered** (each instruction adds a layer).  
+2. Images are **immutable**.  
+3. Images are **portable** across environments.  
+4. Built from **Dockerfile instructions**.  
+
+---
+
+## 23. Command to list image layers
+```
+docker history <image_name>
+```
+
+---
