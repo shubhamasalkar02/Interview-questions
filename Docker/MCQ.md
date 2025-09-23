@@ -279,7 +279,8 @@ docker-compose up
 ```
 
 ---
-35. What is a Multi-Stage Build?
+
+## 35. What is a Multi-Stage Build?
 A multi-stage build in Docker allows multiple FROM statements in a Dockerfile.
 
 Each FROM starts a new stage.
@@ -289,7 +290,8 @@ You can copy only the required artifacts from one stage to another.
 Helps reduce final image size by excluding unnecessary dependencies.
 
 ---
-36. What is the difference between Volume and Bind Mounts?
+
+## 36. What is the difference between Volume and Bind Mounts?
 
 | Feature     | Volumes                       | Bind Mounts                  |
 | ----------- | ----------------------------- | ---------------------------- |
@@ -315,5 +317,85 @@ Docker provides two main storage options:
 The **Docker Client** is a command-line tool (`docker`) that allows users to interact with the Docker daemon.  
 - It sends requests (using Docker REST API) to the daemon (`dockerd`).  
 - Commands like `docker run`, `docker build`, `docker ps` are executed via the client.  
+
+---
+
+## 39. What is Docker Networking?
+**Docker Networking** allows containers to communicate with each other, the host, and external systems using network drivers.  
+- It creates isolated networks for containers.  
+- Ensures connectivity and security between services.  
+
+---
+
+## 40. By Default, Container Uses Which Network Driver?
+By default, a container uses the **bridge** network driver.  
+- Containers in the same bridge network can talk to each other using IP or container name.  
+
+---
+
+## 41. What are Network Drivers in Docker?
+**Network drivers** are plugins used by Docker to connect containers to networks.  
+- They decide how containers communicate with each other, the host, and the outside world.  
+
+---
+
+## 42. Types of Network Drivers
+1. **Bridge** – Default, connects containers on the same host.  
+2. **Host** – Shares host’s network namespace (no isolation).  
+3. **Overlay** – For multi-host networking (used in Swarm/K8s).  
+4. **Macvlan** – Assigns a MAC address, container looks like a physical device.  
+5. **None** – Disables networking.  
+
+---
+
+## 43. What is Default Gateway Priority?
+The **default gateway priority** decides which gateway (route) a container will use when multiple gateways exist.  
+- Lower metric value = higher priority.  
+
+---
+
+## 44. What is Gateway in Network with Highest Priority?
+The **gateway with the lowest metric value** is chosen as the highest priority gateway.  
+- It becomes the main path for sending traffic outside the network.  
+
+---
+
+## 45. Who Does Dynamic Subnetting and IP Address Allocation for Dockers?
+The **Docker daemon (dockerd)** with its built-in **IPAM (IP Address Management)** handles:  
+- Assigning subnets.  
+- Allocating IP addresses dynamically to containers.  
+
+---
+
+## 46. What is Container DNS Setting?
+Docker configures an internal **DNS server** inside containers.  
+- It resolves container names to IP addresses.  
+- Uses `/etc/resolv.conf` to manage DNS settings.  
+
+---
+
+## 47. What is Custom Host?
+A **custom host** in Docker means defining host-to-IP mappings inside a container.  
+- Can be set with `--add-host` flag while running a container.  
+- Example: `docker run --add-host mydb:172.20.0.10`  
+
+---
+
+## 48. What is Proxy Server?
+A **proxy server** acts as an intermediate between a client and server.  
+- Forwards requests from client → server.  
+- Used for security, caching, and hiding client identity.  
+
+---
+
+## 49. What is DNAT Filter?
+**DNAT (Destination Network Address Translation)** filter modifies the **destination IP address/port** of packets.  
+- Commonly used in port forwarding (e.g., `80 → 8080`).  
+
+---
+
+## 50. What is NAT and PAT?
+- **NAT (Network Address Translation):** Maps private IPs to public IPs for internet communication.  
+- **PAT (Port Address Translation):** Extends NAT by also translating port numbers, allowing many devices to share one public IP.  
 
 ---
