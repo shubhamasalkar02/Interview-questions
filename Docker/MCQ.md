@@ -425,3 +425,22 @@ A **proxy server** acts as an intermediate between a client and server.
 | WORKDIR     | Change working directory. |
 
 ---
+
+## Difference between COPY and ADD
+
+| Feature        | COPY | ADD |
+|----------------|------|-----|
+| Purpose        | Copies files/directories from local system to container. | Copies files/directories and can also fetch from remote URLs or extract compressed files. |
+| Functionality  | Simple, predictable, only for local copy. | More powerful (supports remote URLs and auto-extracts `.tar` archives). |
+| Best Practice  | Preferred for clarity and consistency. | Use only when extra features (URL or archive extraction) are needed. |
+
+---
+
+## Difference between CMD and ENTRYPOINT
+
+| Feature        | CMD | ENTRYPOINT |
+|----------------|-----|------------|
+| Purpose        | Provides default command/arguments for a container. | Defines the main executable that always runs. |
+| Overriding     | Overridden completely when arguments are passed in `docker run`. | Arguments passed in `docker run` are appended to ENTRYPOINT. |
+| Use Case       | Good for default values (e.g., parameters). | Good for fixed commands with flexible arguments. |
+| Example        | `CMD ["nginx", "-g", "daemon off;"]` | `ENTRYPOINT ["nginx"]` (then `docker run <image> -g daemon off;`) |
