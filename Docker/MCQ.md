@@ -444,3 +444,10 @@ A **proxy server** acts as an intermediate between a client and server.
 | Overriding     | Overridden completely when arguments are passed in `docker run`. | Arguments passed in `docker run` are appended to ENTRYPOINT. |
 | Use Case       | Good for default values (e.g., parameters). | Good for fixed commands with flexible arguments. |
 | Example        | `CMD ["nginx", "-g", "daemon off;"]` | `ENTRYPOINT ["nginx"]` (then `docker run <image> -g daemon off;`) |
+
+---
+## 51. What is exit Codes in docker?
+Exit codes are used by container engines, when a container terminates, to report why it was terminated.
+
+---
+
