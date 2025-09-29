@@ -449,5 +449,14 @@ A **proxy server** acts as an intermediate between a client and server.
 ## 51. What is exit Codes in docker?
 Exit codes are used by container engines, when a container terminates, to report why it was terminated.
 
+| Exit Code | Meaning          | Simple Explanation                                |
+| --------- | ---------------- | ------------------------------------------------- |
+| **0**     | Success          | Container stopped normally, no error.             |
+| **1**     | Error            | Something went wrong inside the container.        |
+| **126**   | Not executable   | Command exists but can’t run.                     |
+| **127**   | Not found        | Command not found inside the container.           |
+| **137**   | Killed           | Force killed (e.g., `docker stop` or low memory). |
+| **139**   | Crash (Segfault) |                                                   |
+
 ---
 
