@@ -176,3 +176,22 @@ Their are two types of selectors:
 
 ---
 
+## 17. What is Deployment?
+Deployments manages Pods and ReplicaSet to run a applications.
+
+---
+
+## 18. What is Deployment Strategies?
+ There is no downtime for our users.
+
+### 1] Rolling Update Strategy (also Known as Incremental)
+- switch to newer version.
+
+### 2] Rolling Back
+- This means that when you roll back to an earlier revision, only the Deployment's Pod template part is rolled back.
+
+### 3] Blue / Green  Deployments
+
+### 4] Canary
+
+---
