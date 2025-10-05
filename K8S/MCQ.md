@@ -223,4 +223,51 @@ Namespaces provide a mechanism for isolating groups of resources within a single
 ---
 
 ## 22. What is volumes 
+Kubernetes volumes provide a way for containers in a pod to access and share data via the filesystem. 
 
+---
+
+## 23. Why volumes are important?
+1.Data Persistence 
+- Containers file are temporary if container stop or crashes the files also deleted.
+- Here volume keep data safe even the container  stop or crashes.
+
+2.Shared Storage
+- Another problem occurs when multiple containers are running in a Pod and need to share files. It can be challenging to set up and access a shared filesystem across all of the containers.
+
+---
+
+## 23. What is Persistent Volumes?
+PV is like a permanent storage which have a lifecycle independent of any individual Pod.
+
+---
+
+## 24. What is  PersistentVolumeClaim?
+A PersistentVolumeClaim (PVC) is a request for storage by a user.
+
+---
+
+## 25. What are Access modes in volumes ?
+- RWO (ReadWriteOnce) → Read & write by one node (multiple pods allowed if on same node).
+- ROX (ReadOnlyMany) → Read-only by many nodes.
+- RWX (ReadWriteMany) → Read & write by many nodes.
+- RWOP (ReadWriteOncePod) → Read & write by only one Pod in the whole cluster (CSI volumes, K8s v1.22+).
+
+---
+
+## 26. What is ConfigMap?
+- A ConfigMap is an API object used to store non-sensitive configuration data.
+- Data is store in key-value pairs.
+
+---
+
+## 27. What is Secrets?
+- A Secret is an object that contains a small amount of sensitive data such as a password, a token, or a key.
+- Data is stored in based 64 encoded format.
+ 
+---
+
+## 28. What is Ingress?
+An Ingress is an API object that defines rules which allow external access to services in a cluster.
+
+--
