@@ -127,3 +127,12 @@ let you expose your app running on many pods through one fixed endpoint (IP/DNS)
 ---
 
 
+## 10. What is Pods ?
+Pods are the smallest deployable units of computing that you can create and manage in Kubernetes.
+
+Pods are packaging of containers.
+
+---
+
+## 11. What is IntraPod ?
+Communication b/w two pods because they share same networks. 
