@@ -278,7 +278,7 @@ New Pods are created based on observed metrics called HPA.
 ---
 
 ## 30. What is Cluster scaling?
-New nodes are creaed .
+New nodes are created .
 
 ---
 
