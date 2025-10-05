@@ -270,4 +270,16 @@ A PersistentVolumeClaim (PVC) is a request for storage by a user.
 ## 28. What is Ingress?
 An Ingress is an API object that defines rules which allow external access to services in a cluster.
 
---
+---
+
+## 29. What is Horizontal Pod Autoscaling?
+New Pods are created based on observed metrics called HPA.
+
+---
+
+## 30. What is Cluster scaling?
+New nodes are creaed .
+
+---
+
+
