@@ -182,7 +182,7 @@ Deployments manages Pods and ReplicaSet to run a applications.
 ---
 
 ## 18. What is Deployment Strategies?
- There is no downtime for our users.
+There is no downtime for our users.
 
 #### 1] Rolling Update Strategy (also Known as Incremental)
 - switch to newer version.
@@ -197,6 +197,30 @@ Deployments manages Pods and ReplicaSet to run a applications.
 ---
 
 ## 18. What is StatefulSets?
+- Support persistent storage.
+- Manages the deployment and scaling of a set of Pods, and provides guarantees about the ordering and uniqueness of these Pods.
+
+---
+
+## 19. What is difference b/w statefulSet and Deployment?
+| **Deployment**                         | **StatefulSet**                     |
+| -------------------------------------- | ----------------------------------- |
+| Pods has random name                   | Pods has random name                |
+| Support persistent storage per pod     | No persistent storage by default    |
+| Used for database related application  | Used for web apps, API's            |
+| Pods are created/ deleted in order     | Pods can be created/ deleted any order|
 
 
 ---
+
+## 20. What is DaemonSet?
+Pods runs on all nodes to performing task such as a minitoring and logging.
+
+---
+## 21. What is Namespaces?
+Namespaces provide a mechanism for isolating groups of resources within a single cluster. 
+
+---
+
+## 22. What is volumes 
+
