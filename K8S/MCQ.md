@@ -146,3 +146,33 @@ Communication b/w two pods because they share same networks.
 ---
 
 ## 13. What is ReplicaSet ?
+- Work same as a Replication Controller.
+- Support Equality and Set based selector.
+
+---
+
+## 14. What is d/f b/w rc and rs?
+| Replication Controller (RC)            | ReplicaSet (RS)                                |
+| -------------------------------------- | ---------------------------------------------- |
+| Support equality based selector        | Support eqaulity and set based selector        |
+| It is old version                      | It is updated version                          |
+| It is less used                        | Mostly used through deployment                 |
+
+---
+
+## 15. What is Labels?
+Labels are tags added to Kubernetes objects to identify and organize them.
+
+Are key key-value pairs that are attached to objects such as pod.
+
+---
+
+## 16. What are selctors and it types ?
+Selectors are used to find and group objects based on their labels.
+
+Their are two types of selectors:
+- 1] Equality-based Selector – Selects objects where the label equals or not equals a value.
+- 2] Set-based Selector – Selects objects where the label is in, not in, or exists in a set of values.
+
+---
+
