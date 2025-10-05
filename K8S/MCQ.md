@@ -136,3 +136,8 @@ Pods are packaging of containers.
 
 ## 11. What is IntraPod ?
 Communication b/w two pods because they share same networks. 
+
+---
+
+## 12. What is Replication Controller?
+
