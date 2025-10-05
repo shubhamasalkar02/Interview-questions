@@ -57,8 +57,73 @@ Nodes are called instances.
 
 ---
 
-## 6. 
+## 6. Components of K8S architecture ?
+### Control plane/ Master Node components
+
+1.kube-apiserver
+- Designed to scale horizontally—that is, it scales by deploying more instances.
+- Communication between server through API server.
+
+2.kube-scheduler
+-  Watches for newly created Pods with no assigned node, and selects a node for them to run on.
+-  Deploy pod  on worker node.
+
+3.kube-controller-manager
+- Check/verify pod running or not.
+  
+4.ETCD
+- Consistent and highly-available key value store used as Kubernetes backing store for all cluster data.
+
+---
 
 
+### Control plane/ Master Node components 
+
+1.Container runtime
+- Empowers Kubernetes to run containers effectively.
+- Work for managing the execution and lifecycle of containers.
+
+2.kube-proxy 
+- Allow multiple pod to communicate inside or outside of your cluster.
+
+3.kubelet 
+- An agent that runs on each node in the cluster. It makes sure that containers are running in a Pod.
+- Send all information of working node to API.
+
+4.Pod
+- Packing of containers.
+
+---
+
+## 7. What is Addons?
+Addons in Kubernetes are extra tools or components that add special features to the cluster, like DNS, dashboards, or monitoring.
+
+---
+
+## 8. Control plane deployment options ?
+| **Method**                 | **Description (Simple Words)**                                               |
+| -------------------------- | ---------------------------------------------------------------------------- |
+| **Traditional Deployment** | Control plane runs directly on machines or VMs using system services.        |
+| **Static Pods**            | Control plane runs as static Pods managed by kubelet (used by kubeadm).      |
+| **Self-hosted**            | Control plane runs as Pods inside the cluster, managed by Kubernetes itself. |
+| **Managed Services**       | Cloud providers manage the control plane for you (e.g., GKE, EKS, AKS).      |
+
+---
+
+## 9. What are services  and it types?
+let you expose your app running on many pods through one fixed endpoint (IP/DNS).
+
+1.ClusterIP
+- Expose service on cluster internal IP.
+- default service.
+
+2.NodePort
+- Range between 30,000 - 32,767.
+- Expose service on each Nodes IP (External access).
+
+3.Load Balancer
+- Expose service externally usinga external load balancer.
+
+---
 
 
