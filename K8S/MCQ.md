@@ -140,4 +140,9 @@ Communication b/w two pods because they share same networks.
 ---
 
 ## 12. What is Replication Controller?
+- A Replication Controller in Kubernetes ensures that a specific number of identical Pods are always running in the cluster.
+- Support Only Equality based selector.
 
+---
+
+## 13. What is ReplicaSet ?
