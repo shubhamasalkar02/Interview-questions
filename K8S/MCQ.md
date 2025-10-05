@@ -28,4 +28,24 @@ Kubernetes is an open-source platform to manage containerized applications
 
 ---
 
-## 3.  
+## 3. What is hypervisior and it types?
+A hypervisor is software that creates and manages virtual machines (VMs) on a single physical computer.
+
+Types:
+- Type 1 (Bare-metal): Runs directly on hardware (e.g., VMware ESXi, Hyper-V).
+- Type 2 (Hosted): Runs on top of an operating system (e.g., VirtualBox, VMware Workstation).
+
+---
+
+## 4. difference between Traditional deployment era, Virtualized deployment era, Container deployment era ?
+
+| Feature          | Traditional Deployment   | Virtualized Deployment | Container Deployment                     |
+| ---------------- | ------------------------ | ---------------------- | ---------------------------------------- |
+| **Isolation**    | None (all apps share OS) | Each VM has its own OS | Each container shares OS but isolated    |
+| **Resource Use** | Heavy                    | Moderate               | Light                                    |
+| **Startup Time** | Slow (minutes)           | Faster (minutes)       | Very Fast (seconds)                      |
+| **Scalability**  | Difficult                | Easier                 | Very Easy                                |
+| **Portability**  | Low                      | Medium                 | High                                     |
+| **Management**   | Manual                   | With hypervisor        | With container tools (e.g., Docker, K8s) |
+
+---
