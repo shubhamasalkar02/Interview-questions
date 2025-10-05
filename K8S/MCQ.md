@@ -49,3 +49,16 @@ Types:
 | **Management**   | Manual                   | With hypervisor        | With container tools (e.g., Docker, K8s) |
 
 ---
+
+## 5. What is Cluster and Nodes?
+Cluster is group of servers or nodes.
+
+Nodes are called instances.
+
+---
+
+## 6. 
+
+
+
+
